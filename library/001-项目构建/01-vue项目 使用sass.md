@@ -1,4 +1,4 @@
-## vue项目 使用sass
+# vue项目 使用sass
 
 > 以下配置基于 vue2.0, webpack 2.0
 
